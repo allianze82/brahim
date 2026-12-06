@@ -1,0 +1,16 @@
+name: Core testleri
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      # Plugin projesi AutoCAD DLL'leri gerektirir; burada sadece Core + testler derlenir.
+      - run: dotnet test tests/DwgDenetci.Core.Tests/DwgDenetci.Core.Tests.csproj --logger "console;verbosity=normal"
