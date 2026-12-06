@@ -1,0 +1,68 @@
+{
+  "name": "AzDTN 2.7-3 — Fərdi yaşayış evləri",
+  "scope": "Fərdi yaşayış evləri (≤3 yerüstü mərtəbə, ≤12 m). Başqa bina növlərinə tətbiq etmə.",
+  "effectiveDate": "2023-12-06",
+  "cadHygiene": {
+    "layerPattern": "^[A-Z]{1,2}-[A-Z0-9_-]+$",
+    "minLineLengthM": 0.001,
+    "roomLayers": [ "A-AREA", "A-ROOM", "ODA", "OTAQ" ]
+  },
+  "rooms": [
+    {
+      "id": "sanitar-qovsaq",
+      "name": "Birləşmiş sanitar qovşaq",
+      "keywords": [ "SANITAR QOVŞAQ", "SANITAR QOVSAQ", "BIRLƏŞMIŞ" ],
+      "minAreaM2": 3.8,
+      "ref": "AzDTN 2.7-3, 5.1"
+    },
+    {
+      "id": "qonaq",
+      "name": "Ümumi/qonaq otağı",
+      "keywords": [ "QONAQ", "ÜMUMI OTAQ", "SALON", "OTURMA", "LIVING" ],
+      "minWidthM": 3.0,
+      "minAreaM2": 16,
+      "ref": "AzDTN 2.7-3, 5.1"
+    },
+    {
+      "id": "yataq",
+      "name": "Yataq otağı",
+      "keywords": [ "YATAQ", "YATAK", "BEDROOM" ],
+      "minWidthM": 3.0,
+      "minAreaM2": 9,
+      "note": "2 nəfərlik 12 m², mansardda 8 m² (tövsiyə)",
+      "ref": "AzDTN 2.7-3, 5.1"
+    },
+    {
+      "id": "metbex",
+      "name": "Mətbəx",
+      "keywords": [ "MƏTBƏX", "METBEX", "MUTFAK", "KITCHEN" ],
+      "minWidthM": 2.6,
+      "minAreaM2": 9,
+      "note": "Mətbəx-yemək zonası 6 m² (tövsiyə)",
+      "ref": "AzDTN 2.7-3, 5.1"
+    },
+    {
+      "id": "dehliz",
+      "name": "Dəhliz",
+      "keywords": [ "DƏHLIZ", "DEHLIZ", "KORIDOR" ],
+      "minWidthM": 1.4,
+      "ref": "AzDTN 2.7-3, 5.1"
+    },
+    {
+      "id": "hamam",
+      "name": "Hamam",
+      "keywords": [ "HAMAM", "VANNA", "BANYO" ],
+      "minWidthM": 1.5,
+      "minAreaM2": 3.2,
+      "ref": "AzDTN 2.7-3, 5.1"
+    },
+    {
+      "id": "ayaqyolu",
+      "name": "Ayaqyolu",
+      "keywords": [ "AYAQYOLU", "TUVALET", "WC" ],
+      "minWidthM": 0.8,
+      "note": "Əl-üz yuyanla 1,2 m",
+      "ref": "AzDTN 2.7-3, 5.1"
+    }
+  ]
+}
